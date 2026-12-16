@@ -245,3 +245,120 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible { 
 }
 
 .gh-repo-toolbar .gh-count { margin:0; }
+
+
+/* Larger dashboard scale */
+:root { --content: 1520px; --radius: 16px; }
+
+.gh-page-wrap,.gh-page-footer { width: min(var(--content),calc(100% - 64px)); }
+.gh-site-nav { min-height: 66px; padding: 9px 15px; }
+.gh-brand { gap: 12px; }
+.gh-brand img { width: 38px; height: 38px; }
+.gh-brand b { font-size: 12px; }
+.gh-brand small { font-size: 10px; }
+.gh-nav-links a,.gh-nav-github { font-size: 11px; }
+.gh-nav-links a { padding: 10px 14px; }
+.gh-nav-github { padding: 10px 15px; }
+
+.gh-page-hero { padding-top: 66px; }
+.gh-page-kicker,.gh-page-rule { font-size: 10px; }
+.gh-page-hero p { font-size: 13px; }
+.gh-page-profile-link { font-size: 10px; }
+
+.gh-dashboard { gap: 18px; }
+.gh-dashboard-status { min-height: 44px; font-size: 10px; }
+.gh-status-dot { width: 7px; height: 7px; }
+.gh-refresh { padding: 10px 14px; font-size: 10px; }
+.gh-overview,.gh-two-column { gap: 16px; }
+.gh-profile { min-height: 248px; padding: 30px; }
+.gh-profile-head { gap: 19px; }
+.gh-avatar { width: 76px; height: 76px; }
+.gh-eyebrow { font-size: 10px; }
+.gh-profile-name { font-size: 26px; }
+.gh-handle { font-size: 11px; }
+.gh-profile-bio { margin: 23px 0 20px; font-size: 13px; }
+.gh-profile-foot { padding-top: 17px; }
+.gh-member-since,.gh-profile-link { font-size: 10px; }
+
+.gh-stats { gap: 12px; }
+.gh-stat { min-height: 116px; padding: 20px 21px; }
+.gh-stat-label { font-size: 10px; }
+.gh-stat-value { margin-top: 14px; font-size: 32px; }
+.gh-stat-note { font-size: 10px; }
+
+.gh-block { padding: 28px; }
+.gh-block-head { margin-bottom: 21px; }
+.gh-block-title { font-size: 20px; }
+.gh-block-subtitle { font-size: 11px; }
+.gh-count,.gh-repo-toolbar a { font-size: 10px; }
+.gh-repo-toolbar { margin-bottom: 17px; }
+.gh-repo-controls { gap: 10px; }
+.gh-search,.gh-sort { min-height: 42px; font-size: 11px; }
+.gh-search { width: min(260px,36vw); padding-inline: 13px; }
+.gh-sort { padding-left: 12px; }
+.gh-repo-grid { gap: 12px; }
+.gh-repo-card { min-height: 164px; padding: 19px; }
+.gh-repo-name { font-size: 14px; }
+.gh-repo-arrow { font-size: 16px; }
+.gh-repo-description { min-height: 42px; margin: 10px 0 14px; font-size: 11px; }
+.gh-repo-meta { gap: 14px; font-size: 10px; }
+.gh-lang-dot { width: 7px; height: 7px; }
+.gh-empty { padding: 36px 20px; font-size: 12px; }
+
+.gh-language-list { gap: 19px; margin-top: 24px; }
+.gh-language-row { grid-template-columns: 90px minmax(0,1fr) 40px; gap: 12px; }
+.gh-language-name { font-size: 11px; }
+.gh-language-track { height: 6px; }
+.gh-language-percent { font-size: 10px; }
+.gh-language-footnote { margin-top: 22px; font-size: 10px; }
+
+.gh-activity-item { grid-template-columns: 34px minmax(0,1fr) auto; gap: 13px; padding: 14px 0; }
+.gh-activity-icon { width: 33px; height: 33px; font-size: 13px; }
+.gh-activity-title { font-size: 11px; }
+.gh-activity-repo,.gh-activity-time { font-size: 10px; }
+
+.gh-contribution-panel { margin-top: 14px; padding: 28px; }
+.gh-contribution-graph { padding: 10px 6px; }
+.gh-terminal-head { padding: 14px 18px; }
+.gh-terminal-body { padding: 19px 21px 16px; font-size: 11px; }
+.gh-terminal-output { max-height: 150px; }
+.gh-terminal-hint { font-size: 9px; }
+
+@media (max-width: 900px) {
+  .gh-page-wrap,.gh-page-footer { width: calc(100% - 48px); }
+  .gh-profile { min-height: 220px; }
+  .gh-block { padding: 24px; }
+}
+
+@media (max-width: 680px) {
+  .gh-page-wrap,.gh-page-footer { width: calc(100% - 32px); }
+  .gh-site-nav { min-height: 56px; }
+  .gh-dashboard { gap: 13px; }
+  .gh-profile { padding: 21px; }
+  .gh-avatar { width: 62px; height: 62px; }
+  .gh-profile-name { font-size: 22px; }
+  .gh-profile-bio { font-size: 12px; }
+  .gh-stat { min-height: 100px; padding: 15px; }
+  .gh-stat-label { font-size: 9px; }
+  .gh-stat-value { font-size: 27px; }
+  .gh-stat-note { font-size: 9px; }
+  .gh-block { padding: 20px; }
+  .gh-block-title { font-size: 19px; }
+  .gh-block-subtitle { font-size: 11px; }
+  .gh-search,.gh-sort { min-height: 40px; font-size: 10px; }
+  .gh-repo-card { min-height: 142px; padding: 17px; }
+  .gh-repo-name { font-size: 13px; }
+  .gh-repo-description { font-size: 11px; }
+  .gh-repo-meta { font-size: 9px; }
+  .gh-activity-item { grid-template-columns: 30px minmax(0,1fr); gap: 11px; }
+  .gh-activity-icon { width: 30px; height: 30px; }
+  .gh-activity-title { font-size: 11px; }
+  .gh-contribution-panel { padding: 20px; }
+  .gh-terminal-body { padding: 17px 18px 14px; font-size: 10px; }
+}
+@media (max-width: 480px) {
+  .gh-page-wrap,.gh-page-footer { width: calc(100% - 28px); }
+  .gh-brand img { width: 30px; height: 30px; }
+  .gh-brand b { font-size: 10px; }
+  .gh-brand small { font-size: 8px; }
+}
