@@ -362,3 +362,48 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible { 
   .gh-brand b { font-size: 10px; }
   .gh-brand small { font-size: 8px; }
 }
+
+
+/* Desktop canvas fill + tighter content rhythm */
+:root { --content: 1720px; }
+.gh-site-nav { width: min(var(--content),100%); }
+.gh-page-wrap,.gh-page-footer { width: min(var(--content),calc(100% - 80px)); }
+.gh-page-hero { padding-top: 52px; }
+.gh-page-hero-content { padding-top: 21px; padding-bottom: 25px; }
+.gh-dashboard { gap: 14px; }
+.gh-overview { grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr); }
+.gh-stats { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.gh-stat { min-height: 132px; padding: 19px; }
+.gh-stat-value { font-size: clamp(26px,2vw,34px); }
+.gh-two-column { grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); }
+.gh-repo-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
+.gh-repo-card { min-height: 150px; }
+.gh-block { padding: 25px; }
+.gh-contribution-panel { padding: 25px; }
+.gh-page-footer { margin-top: 48px; }
+
+@media (min-width: 1680px) {
+  .gh-repo-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .gh-repo-card { min-height: 158px; }
+}
+@media (max-width: 1180px) {
+  .gh-page-wrap,.gh-page-footer { width: calc(100% - 56px); }
+  .gh-overview { grid-template-columns: minmax(0,1fr) minmax(0,1.05fr); }
+  .gh-stats { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .gh-repo-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 900px) {
+  .gh-site-nav { width: 100%; }
+  .gh-overview { grid-template-columns: 1fr; }
+  .gh-stats { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .gh-stat { min-height: 112px; padding: 15px; }
+  .gh-repo-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 680px) {
+  .gh-page-wrap,.gh-page-footer { width: calc(100% - 32px); }
+  .gh-page-hero { padding-top: 38px; }
+  .gh-stats { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .gh-repo-grid { grid-template-columns: 1fr; }
+  .gh-dashboard { gap: 12px; }
+  .gh-page-footer { margin-top: 35px; }
+}
